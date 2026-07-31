@@ -29,10 +29,10 @@ export default function EventSection() {
             {EVENTS.map((event) => (
               <div
                 key={event.id}
-                className="bg-white border border-gray-200 rounded-sm overflow-hidden hover:shadow-md transition-shadow"
+                className="bg-white border border-gray-200 rounded-sm overflow-hidden hover:shadow-md transition-shadow flex flex-col"
               >
                 {/* Card Header */}
-                <div className="p-4 md:p-6 border-b border-gray-200">
+                <div className="p-4 md:p-6 border-b border-gray-200 flex-1">
                   <div className="inline-block bg-red-600 text-white text-xs font-semibold px-2 md:px-3 py-1 rounded-sm mb-2 md:mb-3">
                     AGENDA RANTING
                   </div>
