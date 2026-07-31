@@ -104,6 +104,8 @@ export const EVENTS = [
     time: '19:30 WIB',
     location: 'Sekretariat Ranting Mustikasari',
     formLink: 'https://forms.google.com',
+    // Ubah menjadi true ketika acara sudah dimulai & absensi dibuka
+    isStarted: false,
   },
   {
     id: 2,
@@ -113,5 +115,7 @@ export const EVENTS = [
     time: '09:00 WIB',
     location: 'Wilayah Mustikasari',
     formLink: 'https://forms.google.com',
+    // Ubah menjadi true ketika acara sudah dimulai & absensi dibuka
+    isStarted: false,
   },
 ];
