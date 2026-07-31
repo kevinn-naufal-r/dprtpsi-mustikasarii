@@ -101,7 +101,7 @@ export const EVENTS = [
     title: 'Silahturahmi Solidaritas KSB PSI DPC&DPRt Kecamatan Mustikajaya',
     date: 'Sabtu',
     fullDate: '01 Agustus 2026',
-    time: '14:00 WIB',
+    time: '17:00 WIB',
     location: 'Lapangan Bola RBT Babakan Caringin Mustikasari.',
     formLink: 'https://forms.gle/gigPPZ3TysVEjfzT8',
     // Ubah menjadi true ketika acara sudah dimulai & absensi dibuka
