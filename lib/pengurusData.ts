@@ -105,7 +105,7 @@ export const EVENTS = [
     location: 'Sekretariat Ranting Mustikasari',
     formLink: 'https://forms.google.com',
     // Ubah menjadi true ketika acara sudah dimulai & absensi dibuka
-    isStarted: false,
+    isStarted: true,
   },
   {
     id: 2,
