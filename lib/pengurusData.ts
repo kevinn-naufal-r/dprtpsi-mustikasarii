@@ -69,7 +69,7 @@ export const DATA_PENGURUS = [
     alamat: 'Mustikasari - Jl. Mawar',
     nomorKta: 'S327520260000346',
     fotoUrl: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=500&fit=crop',
-    ktaImage: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=500&fit=crop',
+    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1785502549/WhatsApp_Image_2026-07-31_at_19.53.35_j1ukpe.jpg',
   },
   {
     id: 9,
@@ -78,7 +78,7 @@ export const DATA_PENGURUS = [
     alamat: 'Mustikasari - Jl. Mawar',
     nomorKta: 'S327520260000343',
     fotoUrl: 'https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&h=500&fit=crop',
-    ktaImage: 'https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&h=500&fit=crop',
+    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1785502550/WhatsApp_Image_2026-07-31_at_19.53.37_lltfjx.jpg',
   },
   {
     id: 10,
