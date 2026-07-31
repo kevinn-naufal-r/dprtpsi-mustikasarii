@@ -1,10 +1,13 @@
 'use client';
 
+import { useState } from 'react';
 import HeroBanner from '@/components/HeroBanner';
 import { Calendar } from 'lucide-react';
 import { EVENTS, SHOW_AGENDA_SECTION } from '@/lib/pengurusData';
 
 export default function EventSection() {
+  const [popupEventId, setPopupEventId] = useState<number | null>(null);
+
   return (
     <div className="w-full">
       <HeroBanner title="Agenda/Absensi" />
@@ -53,14 +56,23 @@ export default function EventSection() {
 
                 {/* Card Footer */}
                 <div className="p-4 md:p-6 border-t border-gray-200">
-                  <a
-                    href={event.formLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full bg-red-600 text-white font-semibold py-2 md:py-3 px-4 rounded-sm text-center text-sm md:text-base hover:bg-red-700 transition-colors block"
-                  >
-                    Hadiri & Isi Absensi Kegiatan
-                  </a>
+                  {event.isStarted ? (
+                    <a
+                      href={event.formLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full bg-red-600 text-white font-semibold py-2 md:py-3 px-4 rounded-sm text-center text-sm md:text-base hover:bg-red-700 transition-colors block"
+                    >
+                      Hadiri & Isi Absensi Kegiatan
+                    </a>
+                  ) : (
+                    <button
+                      onClick={() => setPopupEventId(event.id)}
+                      className="w-full bg-gray-400 text-white font-semibold py-2 md:py-3 px-4 rounded-sm text-center text-sm md:text-base cursor-not-allowed"
+                    >
+                      Hadiri & Isi Absensi Kegiatan
+                    </button>
+                  )}
                 </div>
               </div>
             ))}
@@ -68,6 +80,35 @@ export default function EventSection() {
         )}
       </div>
       </section>
+
+      {/* Popup: Acara Belum Dimulai */}
+      {popupEventId !== null && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50"
+          onClick={() => setPopupEventId(null)}
+        >
+          <div
+            className="bg-white rounded-xl shadow-2xl p-6 max-w-xs w-full mx-4 text-center"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex justify-center mb-4">
+              <Calendar className="w-12 h-12 text-gray-400" />
+            </div>
+            <h3 className="text-base font-bold text-gray-800 mb-2">
+              Acara Belum Dimulai
+            </h3>
+            <p className="text-sm text-gray-500 mb-5">
+              Absensi kegiatan ini belum dibuka. Silakan hadir sesuai jadwal yang telah ditentukan dan tunggu konfirmasi dari panitia.
+            </p>
+            <button
+              onClick={() => setPopupEventId(null)}
+              className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded-sm transition-colors"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
