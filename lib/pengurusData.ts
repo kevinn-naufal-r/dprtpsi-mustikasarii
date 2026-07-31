@@ -82,12 +82,12 @@ export const DATA_PENGURUS = [
   },
   {
     id: 10,
-    nama: 'xxx',
+    nama: 'ALWI ARDABILI',
     jabatan: 'KOORDINATOR TPS',
     alamat: 'Mustikasari - PTI, Jl. Erlangga II',
     nomorKta: '',
     fotoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=500&fit=crop',
-    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1783413750/ROSANA_erstha.jpg',
+    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1785502550/WhatsApp_Image_2026-07-31_at_19.53.34_x9a93t.jpg',
   },
 ];
 
