@@ -11,7 +11,7 @@ export const DATA_PENGURUS = [
   {
     id: 2,
     nama: 'JAENI SE',
-    jabatan: 'WAKIL KETUA',
+    jabatan: 'WAKIL KETUA I',
     alamat: 'Mustikasari - Jl. Jati Kencana I',
     nomorKta: '',
     fotoUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop',
@@ -20,7 +20,7 @@ export const DATA_PENGURUS = [
   {
     id: 3,
     nama: 'RR WIWIK SUZANA HANDAYANI',
-    jabatan: 'WAKIL KETUA',
+    jabatan: 'WAKIL KETUA II',
     alamat: 'Mustikasari - PTI, Jl. Erlangga II',
     nomorKta: '',
     fotoUrl: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=500&fit=crop',
@@ -55,9 +55,9 @@ export const DATA_PENGURUS = [
   },
   {
     id: 7,
-    nama: 'Hj. ISMIATI BSC',
+    nama: 'LILA SARITA',
     jabatan: 'WAKIL BENDAHARA',
-    alamat: 'Mustikasari - PTI, Jl. Erlangga II',
+    alamat: 'Mustikasari - Kp. Babakan',
     nomorKta: '',
     fotoUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop',
     ktaImage: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop',
