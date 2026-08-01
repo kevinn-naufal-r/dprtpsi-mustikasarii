@@ -64,12 +64,12 @@ export const DATA_PENGURUS = [
   },
   {
     id: 8,
-    nama: 'JAJANG NURJAMAN SPD',
+    nama: 'SRI AGUNG SUGIARSI',
     jabatan: 'KOORDINATOR RW',
     alamat: 'Mustikasari - Jl. Mawar',
     nomorKta: '',
     fotoUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=500&fit=crop',
-    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1785502549/WhatsApp_Image_2026-07-31_at_19.53.35_j1ukpe.jpg',
+    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1783413750/SRI_AGUNG_xw1wew.jpg',
   },
   {
     id: 9,
@@ -82,12 +82,12 @@ export const DATA_PENGURUS = [
   },
   {
     id: 10,
-    nama: 'ALWI ARDABILI',
+    nama: 'NONY',
     jabatan: 'KOORDINATOR TPS',
-    alamat: 'Mustikasari - PTI, Jl. Erlangga II',
+    alamat: 'Mustikasari - Kp. Babakan Gardu',
     nomorKta: '',
     fotoUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop',
-    ktaImage: 'https://res.cloudinary.com/dyromez82/image/upload/v1785502550/WhatsApp_Image_2026-07-31_at_19.53.34_x9a93t.jpg',
+    ktaImage: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop',
   },
 ];
 
